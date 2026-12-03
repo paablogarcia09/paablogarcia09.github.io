@@ -158,6 +158,60 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 6. Sistemas de almacenamiento externo. Tipos. Características y funcionamiento",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Sistemas de almacenamiento externo",
+          "subapartados": [
+              { "titulo": "Estructura" },
+              { "titulo": "Características" },
+              { "titulo": "Puertos de conexión" }
+          ]
+        },
+        {
+          "titulo": "Tipos de memorias externas"
+        },
+        {
+          "titulo": "Características y funciones",
+          "subapartados": [
+            { "titulo": "Dispositivos de almacenamiento magnético",
+              "subsubapartados": [
+                  { "titulo": "Discos magnéticos" },
+                  { "titulo": "Cintas magnéticas" }
+                ] 
+            },
+            { "titulo": "Dispositivos de almacenamiento óptico" ,
+              "subsubapartados": [
+                    { "titulo": "CD" },
+                    { "titulo": "DVD" },
+                    { "titulo": "Blu-Ray" }
+                  ]
+            }
+            { "titulo": "Dispositivos de almacenamiento magneto-óptico" },
+            { "titulo": "Memorias flash" },
+            { "titulo": "Dispositivos de estado sólido (SSD)",
+              "subsubapartados": [
+                    { "titulo": "SSD basados en memoria volátil" },
+                    { "titulo": "SSD basados en memoria no volátil" },
+                    { "titulo": "Tecnología SSD: NVMe, SATA, M.2" },
+                  ] 
+            },
+            { "titulo": "NAS" },
+            { "titulo": "RAID" }
+          ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
