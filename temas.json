@@ -1,0 +1,115 @@
+{
+  "temas": [
+    {
+      "nombre": "La fotosíntesis",
+      "indice": [
+        {
+          "titulo": "Concepto e importancia",
+          "subapartados": [
+            { "titulo": "Definición" },
+            { "titulo": "Importancia biológica y ecológica" }
+          ]
+        },
+        {
+          "titulo": "Fase luminosa",
+          "subapartados": [
+            { "titulo": "Fotosistemas I y II" },
+            {
+              "titulo": "Transporte electrónico",
+              "subsubapartados": ["Fotólisis del agua", "Síntesis de ATP y NADPH"]
+            }
+          ]
+        },
+        {
+          "titulo": "Fase oscura",
+          "subapartados": [
+            {
+              "titulo": "Ciclo de Calvin",
+              "subsubapartados": ["Fijación del CO2", "Reducción", "Regeneración de la RuBP"]
+            }
+          ]
+        },
+        {
+          "titulo": "Factores que influyen",
+          "subapartados": [
+            { "titulo": "Luz" },
+            { "titulo": "Temperatura" },
+            { "titulo": "Concentración de CO2" }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "La Revolución Industrial",
+      "indice": [
+        {
+          "titulo": "Introducción",
+          "subapartados": [
+            { "titulo": "Concepto y cronología" },
+            { "titulo": "Causas de su origen en Gran Bretaña" }
+          ]
+        },
+        {
+          "titulo": "Transformaciones económicas",
+          "subapartados": [
+            {
+              "titulo": "Innovaciones técnicas",
+              "subsubapartados": ["Máquina de vapor", "Industria textil", "Siderurgia"]
+            },
+            { "titulo": "El ferrocarril" }
+          ]
+        },
+        {
+          "titulo": "Consecuencias sociales",
+          "subapartados": [
+            { "titulo": "Nacimiento de la clase obrera" },
+            { "titulo": "Urbanización" },
+            { "titulo": "Movimiento obrero" }
+          ]
+        },
+        { "titulo": "Conclusiones" }
+      ]
+    },
+    {
+      "nombre": "La Constitución Española de 1978",
+      "indice": [
+        {
+          "titulo": "Proceso constituyente",
+          "subapartados": [
+            { "titulo": "La transición política" },
+            { "titulo": "Elaboración y aprobación" }
+          ]
+        },
+        {
+          "titulo": "Características generales",
+          "subapartados": [
+            { "titulo": "Extensión y rigidez" },
+            { "titulo": "Principios constitucionales" }
+          ]
+        },
+        {
+          "titulo": "Estructura",
+          "subapartados": [
+            { "titulo": "Preámbulo" },
+            { "titulo": "Título preliminar" },
+            {
+              "titulo": "Título I: Derechos y deberes fundamentales",
+              "subsubapartados": [
+                "Capítulo primero: De los españoles y los extranjeros",
+                "Capítulo segundo: Derechos y libertades",
+                "Capítulo tercero: Principios rectores de la política social y económica"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Reforma constitucional",
+          "subapartados": [
+            { "titulo": "Procedimiento ordinario" },
+            { "titulo": "Procedimiento agravado" }
+          ]
+        }
+      ]
+    }
+  ]
+}
