@@ -22,7 +22,15 @@
           "titulo": "Representación de la información",
           "subapartados": [
             { "titulo": "Representación en formatos para el ser humano" },
-            { "titulo": "Representación interna en un computador" }
+            { "titulo": "Representación interna en un computador",
+              "subsubapartados": [
+                "titulo": "Representación de instrucciones",
+                "titulo": "Representación de texto",
+                "titulo": "Representación de valores numéricos",
+                "titulo": "Representación de sonido",
+                "titulo": "Representación de imágenes"
+              ]
+            }
           ]
         },
         {
