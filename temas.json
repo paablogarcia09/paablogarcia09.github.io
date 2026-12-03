@@ -43,6 +43,44 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 2. Elementos funcionales de un ordenador digital. Arquitectura",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Ordenador digital",
+          "subapartados": [
+              { "titulo": "Características" },
+              { "titulo": "Tipos" }
+          ]
+        },
+        {
+          "titulo": "Elementos funcionales de un ordenador digital",
+          "subapartados": [
+              { "titulo": "CPU" },
+              { "titulo": "Memoria" },
+              { "titulo": "Unidad de entrada/salida" },
+              { "titulo": "Buses" }
+          ]
+        },
+        {
+          "titulo": "Arquitectura del ordenador",
+          "subapartados": [
+            { "titulo": "Arquitectura Von Neumann" },
+            { "titulo": "Arquitectura Harvard" },
+            { "titulo": "Arquitecturas híbridas" }
+          ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
