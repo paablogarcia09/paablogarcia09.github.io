@@ -81,6 +81,42 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 3. Componentes, estructura y funcionamiento de la unidad central de proceso",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Unidad central de proceso",
+          "subapartados": [
+              { "titulo": "Características" }
+          ]
+        },
+        {
+          "titulo": "Estructura"
+        },
+        {
+          "titulo": "Componentes",
+          "subapartados": [
+            { "titulo": "Registros" },
+            { "titulo": "Buses" },
+            { "titulo": "Unidad de control" },
+            { "titulo": "Unidad aritmético-lógica" },
+            { "titulo": "Componentes de las CPU actuales" }
+          ]
+        },
+        {
+          "titulo": "Funcionamiento"
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
