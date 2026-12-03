@@ -117,6 +117,47 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 4. Memoria interna. Tipos. Direccionamiento. Características y funciones",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Características y funciones",
+          "subapartados": [
+              { "titulo": "Características" },
+              { "titulo": "Estructura" }
+          ]
+        },
+        {
+          "titulo": "Tipos de memoria interna",
+          "subapartados": [
+              { "titulo": "Registros" },
+              { "titulo": "Memoria caché" },
+              { "titulo": "Memoria principal",
+                "subsubapartados": [
+                  { "titulo": "RAM" },
+                  { "titulo": "ROM" }
+                ]
+              },
+          ]
+        },
+        {
+          "titulo": "Direccionamiento",
+          "subapartados": [
+            { "titulo": "Mecanismos de direccionamiento" },
+            { "titulo": "Modos de direccionamiento" }
+          ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
