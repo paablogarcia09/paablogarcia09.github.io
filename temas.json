@@ -191,14 +191,14 @@
                     { "titulo": "DVD" },
                     { "titulo": "Blu-Ray" }
                   ]
-            }
+            },
             { "titulo": "Dispositivos de almacenamiento magneto-óptico" },
             { "titulo": "Memorias flash" },
             { "titulo": "Dispositivos de estado sólido (SSD)",
               "subsubapartados": [
                     { "titulo": "SSD basados en memoria volátil" },
                     { "titulo": "SSD basados en memoria no volátil" },
-                    { "titulo": "Tecnología SSD: NVMe, SATA, M.2" },
+                    { "titulo": "Tecnología SSD: NVMe, SATA, M.2" }
                   ] 
             },
             { "titulo": "NAS" },
