@@ -273,7 +273,7 @@ function corregir(esperado, usuario, okTh) {
 }
 
 function htmlResultado(res) {
-  const lis = res.filas.map(f => {
+  const lis = res.filas.map((f, idx) => {
     const pad = (f.it.nivel - 1) * 22;
     let ico, clase, nota = '';
     if (f.estado === 'falta') {
@@ -282,7 +282,12 @@ function htmlResultado(res) {
       const avisos = [];
       if (f.estado === 'casi') avisos.push(`Parecido, pero escribiste «${esc(f.escrito)}»`);
       if (f.nivelMal) avisos.push(`Lo pusiste en el nivel ${f.nivelUsuario} y es del nivel ${f.it.nivel}`);
-      if (f.ordenMal) avisos.push('Está en otra posición');
+      if (f.ordenMal) {
+        const previo = idx > 0 ? res.filas[idx - 1].it.texto : null;
+        avisos.push(previo
+          ? `Está en otra posición: debería ir justo después de «${esc(previo)}»`
+          : 'Está en otra posición: debería ir el primero');
+      }
       if (!avisos.length) { ico = '✅'; clase = 'ok'; nota = 'Correcto'; }
       else { ico = '⚠️'; clase = f.estado === 'ok' ? 'ok' : 'casi'; nota = avisos.join(' · '); }
     }
