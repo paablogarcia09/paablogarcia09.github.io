@@ -104,6 +104,7 @@
             { "titulo": "Buses" },
             { "titulo": "Unidad de control" },
             { "titulo": "Unidad aritmético-lógica" },
+            { "titulo": "Juego de instrucciones" },
             { "titulo": "Componentes de las CPU actuales" }
           ]
         },
