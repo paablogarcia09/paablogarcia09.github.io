@@ -213,6 +213,48 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 9. Lógica de circuitos. Circuitos combinacionales y secuenciales",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Lógica de circuitos",
+          "subapartados": [
+              { "titulo": "Álgebra de Boole" },
+              { "titulo": "Operaciones lógicas" },
+              { "titulo": "Funciones lógicas" },
+              { "titulo": "Mapas de Karnaugh" }
+          ]
+        },
+        {
+          "titulo": "Circuitos combinacionales",
+          "subapartados": [
+              { "titulo": "Codificador" },
+              { "titulo": "Decodificador" },
+              { "titulo": "Multiplexor" },
+              { "titulo": "Demultiplexor" },
+              { "titulo": "Sumador binario" },
+              { "titulo": "Memorias ROM" }
+          ]
+        },
+        {
+          "titulo": "Circuitos secuenciales",
+          "subapartados": [
+            { "titulo": "Biestables" },
+            { "titulo": "Registros"},
+            { "titulo": "Registros"}
+          ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
