@@ -255,6 +255,51 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 10. Representación interna de los datos",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Datos"
+        },
+        {
+          "titulo": "Representación interna de los datos",
+          "subapartados": [
+              { "titulo": "Espacio de representación" },
+              { "titulo": "Modo de representación" }
+          ]
+        },
+        {
+          "titulo": "Representación de datos alfanuméricos"
+        },
+        {
+          "titulo": "Representación de datos numéricos",
+          "subapartados": [
+            { "titulo": "Representación de datos enteros",
+              "subsubapartados": [
+                  { "titulo": "Representación posicional" },
+                  { "titulo": "Representación BCD" }
+                ] 
+            },
+            { "titulo": "Representación de datos reales" ,
+              "subsubapartados": [
+                    { "titulo": "Formato punto flotante IEEE 754" },
+                    { "titulo": "Formato IBM/360" },
+                    { "titulo": "Errores en la representación" }
+                  ]
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
