@@ -300,6 +300,41 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 11. Organización lógica de los datos. Estructuras estáticas",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Organización lógica de los datos",
+          "subapartados": [
+              { "titulo": "Concepto" },
+              { "titulo": "Tipos" }
+          ]
+        },
+        {
+          "titulo": "Estructuras estáticas",
+          "subapartados": [
+              { "titulo": "Arrays (matrices o formaciones)",
+               "subsubapartados": [
+                    { "titulo": "Vectores" },
+                    { "titulo": "Matrices" },
+                    { "titulo": "Cadenas de caracteres" }
+                  ]
+              },
+              { "titulo": "Registros" },
+              { "titulo": "Conjunto (programación)" }
+          ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
