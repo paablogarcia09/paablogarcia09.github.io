@@ -324,8 +324,20 @@
                     { "titulo": "Cadenas de caracteres" }
                   ]
               },
-              { "titulo": "Registros" },
-              { "titulo": "Conjunto (programación)" }
+              { "titulo": "Registros",
+              "subsubapartados": [
+                    { "titulo": "Tipos" },
+                    { "titulo": "Operaciones" },
+                    { "titulo": "Características" },
+                    { "titulo": "Diseño" }
+                  ]
+              },
+              { "titulo": "Conjunto (programación)",
+                "subsubapartados": [
+                    { "titulo": "Definición" },
+                    { "titulo": "Operaciones" }
+                  ]
+              }
           ]
         },
         {
