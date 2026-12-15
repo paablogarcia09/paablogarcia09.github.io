@@ -363,9 +363,14 @@
               { "titulo": "Concepto" },
               { "titulo": "Requisitos de la gestión de memoria" },
               { "titulo": "Tipos de gestión de memoria",
-                "subsubapartados": [
-                    { "titulo": "Monoprogramación" },
-                    { "titulo": "Multiprogramación" }
+                  "subsubapartados": [
+                      { "titulo": "Monoprogramación" },
+                      { "titulo": "Multiprogramación",
+                          "subsubsubapartados": [
+                          { "titulo": "Esquemas de memoria basados en asignación contigua" },
+                          { "titulo": "Esquemas de memoria basados en asignación no contigua" }
+                        ]
+                      }
                   ]
               },
               { "titulo": "Estrategias de gestión de memoria",
