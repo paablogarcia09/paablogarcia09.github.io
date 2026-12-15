@@ -174,8 +174,8 @@ function tituloDe(n) {
 }
 function hijosDe(n) {
   if (typeof n === 'string') return [];
-  for (const k of CLAVES_HIJOS) if (Array.isArray(n[k])) return n[k];
-  return [];
+  const k = Object.keys(n).find(k => Array.isArray(n[k]) && (/apartados$/i.test(k) || CLAVES_HIJOS.includes(k)));
+  return k ? n[k] : [];
 }
 function aplanar(lista, nivel = 1, prefijo = [], salida = []) {
   lista.forEach((nodo, i) => {
