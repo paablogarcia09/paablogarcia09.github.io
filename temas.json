@@ -392,6 +392,47 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 18. Sistemas operativos. Gestión de entradas/salidas",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Dispositivos de entrada/salida" ,
+          "subapartados": [
+              { "titulo": "Introducción" },
+              { "titulo": "Controladores y canales",
+                "subsubapartados": [
+                        { "titulo": "Controladores de E/S" },
+                        { "titulo": "Canales" }
+                ]
+              }
+          ]
+        },
+        { "titulo": "Software de E/S",
+            "subapartados": [
+                { "titulo": "Concepto" },
+                { "titulo": "Subsistema de E/S" },
+                { "titulo": "Manejadores de dispositivos (drivers)" }
+            ]
+        },
+        { "titulo": "Técnicas de gestión de E/S",
+            "subapartados": [
+                { "titulo": "E/S programada" },
+                { "titulo": "E/S dirigida por interrupciones" },
+                { "titulo": "Acceso directo a memoria (DMA)" },
+                { "titulo": "Evolución de las técnicas de gestión de E/S" }
+            ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
