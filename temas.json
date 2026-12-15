@@ -361,8 +361,8 @@
           "titulo": "Gestión de memoria",
           "subapartados": [
               { "titulo": "Concepto" },
-              { "titulo": "Requisitos de la gestión de memoria" },
-              { "titulo": "Tipos de gestión de memoria",
+              { "titulo": "Requisitos" },
+              { "titulo": "Tipos",
                   "subsubapartados": [
                       { "titulo": "Monoprogramación" },
                       { "titulo": "Multiprogramación",
@@ -381,6 +381,9 @@
                     ]
               }
           ]
+        },
+        {
+          "titulo": "Gestión de memoria en sistemas modernos"
         },
         {
           "titulo": "Conclusión"
