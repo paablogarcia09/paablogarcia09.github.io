@@ -347,6 +347,43 @@
           "titulo": "Bibliografía"
         }
       ]
+    },
+    {
+      "nombre": "Tema 17. Sistemas operativos. Gestión de memoria",
+      "indice": [
+        {
+          "titulo": "Introducción"
+        },
+        {
+          "titulo": "Memoria del ordenador"
+        },
+        {
+          "titulo": "Gestión de memoria",
+          "subapartados": [
+              { "titulo": "Concepto" },
+              { "titulo": "Requisitos de la gestión de memoria" },
+              { "titulo": "Tipos de gestión de memoria",
+                "subsubapartados": [
+                    { "titulo": "Monoprogramación" },
+                    { "titulo": "Multiprogramación" }
+                  ]
+              },
+              { "titulo": "Estrategias de gestión de memoria",
+                  "subsubapartados": [
+                      { "titulo": "Políticas de carga" },
+                      { "titulo": "Políticas de ubicación" },
+                      { "titulo": "Políticas de sustitución" }
+                    ]
+              }
+          ]
+        },
+        {
+          "titulo": "Conclusión"
+        },
+        {
+          "titulo": "Bibliografía"
+        }
+      ]
     }
   ]
 }
