@@ -402,7 +402,7 @@
         {
           "titulo": "Dispositivos de entrada/salida" ,
           "subapartados": [
-              { "titulo": "Introducción" },
+              { "titulo": "Concepto" },
               { "titulo": "Controladores y canales",
                 "subsubapartados": [
                         { "titulo": "Controladores de E/S" },
